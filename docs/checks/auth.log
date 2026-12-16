@@ -1,0 +1,50 @@
+Found Java version 21.0.13.1
+Available memory: 9967 MB
+Using JVM args: -Xmx420m
+No check for updates for over 3 month - add-ons may well be out of date
+Job openapi set apiFile = /tmp/ek3zap/openapi.yaml
+Job openapi set targetUrl = http://127.0.0.1:38083
+Job openapi set context = stand
+Job requestor set name = items-allowed
+Job requestor set url = http://127.0.0.1:38083/api/items
+Job requestor set method = GET
+Job requestor set responseCode = 200
+Job requestor set name = own-claim
+Job requestor set url = http://127.0.0.1:38083/api/claims/1
+Job requestor set method = GET
+Job requestor set responseCode = 200
+Job requestor set name = register-item-forbidden
+Job requestor set url = http://127.0.0.1:38083/api/items
+Job requestor set method = POST
+Job requestor set data = {"category":"x","foundPlace":"x","foundOn":"2026-12-01","publicDescription":"x","hiddenDetails":"x"}
+Job requestor set responseCode = 403
+Job requestor set name = approve-forbidden
+Job requestor set url = http://127.0.0.1:38083/api/claims/1/approve
+Job requestor set method = POST
+Job requestor set responseCode = 403
+Job requestor set name = item-claims-forbidden
+Job requestor set url = http://127.0.0.1:38083/api/items/1/claims
+Job requestor set method = GET
+Job requestor set responseCode = 403
+Job passiveScan-wait set maxDuration = 2
+Job report set template = traditional-json
+Job report set reportDir = /tmp/ek3zap/reports
+Job report set reportFile = auth.json
+Job report set reportTitle = lost-found authenticated DAST (user1)
+Job report set displayReport = false
+Job openapi started
+Job openapi added 11 URLs
+Job openapi finished, time taken: 00:00:00
+Job requestor started
+Job requestor requesting URL http://127.0.0.1:38083/api/items
+Job requestor requesting URL http://127.0.0.1:38083/api/claims/1
+Job requestor requesting URL http://127.0.0.1:38083/api/items
+Job requestor requesting URL http://127.0.0.1:38083/api/claims/1/approve
+Job requestor requesting URL http://127.0.0.1:38083/api/items/1/claims
+Job requestor finished, time taken: 00:00:00
+Job passiveScan-wait started
+Job passiveScan-wait finished, time taken: 00:00:00
+Job report started
+Job report generated report /tmp/ek3zap/reports/auth.json
+Job report finished, time taken: 00:00:00
+Automation plan succeeded!

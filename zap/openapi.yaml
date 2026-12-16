@@ -1,0 +1,114 @@
+openapi: 3.0.3
+info:
+  title: lost-found API (локальный стенд)
+  version: '0.1'
+  description: Описание операций для импорта в ZAP. Только для изолированного стенда.
+servers:
+  - url: http://app:8080
+paths:
+  /health:
+    get:
+      responses:
+        '200': { description: Стенд работает }
+  /api/auth/login:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/Login' }
+            example: { login: user1, password: wrong-password }
+      responses:
+        '200': { description: Токен }
+        '401': { description: Неверный логин или пароль }
+        '429': { description: Лимит входов с одного адреса исчерпан }
+  /api/items:
+    get:
+      responses:
+        '200': { description: Каталог находок }
+        '401': { description: Нет входа }
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/NewItem' }
+            example: { category: Ключи, foundPlace: Холл, foundOn: '2026-12-01', publicDescription: Связка ключей, hiddenDetails: Брелок }
+      responses:
+        '201': { description: Создано (только сотрудник) }
+        '403': { description: Нет прав }
+  /api/items/{id}:
+    get:
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer, example: 1 } }
+      responses:
+        '200': { description: Находка }
+        '404': { description: Нет такой находки }
+  /api/items/{id}/claims:
+    get:
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer, example: 1 } }
+      responses:
+        '200': { description: Заявки (только ответственный) }
+        '403': { description: Нет прав }
+  /api/claims:
+    post:
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/NewClaim' }
+            example: { itemId: 3, description: Мой зонт, contact: zap@example.org }
+      responses:
+        '201': { description: Заявка создана }
+        '409': { description: Вещь уже выдана или заявка уже есть }
+  /api/claims/my:
+    get:
+      responses:
+        '200': { description: Свои заявки }
+  /api/claims/{id}:
+    get:
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer, example: 1 } }
+      responses:
+        '200': { description: Своя заявка }
+        '404': { description: Чужая или несуществующая }
+  /api/claims/{id}/approve:
+    post:
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer, example: 1 } }
+      responses:
+        '200': { description: Одобрено (только ответственный) }
+        '403': { description: Нет прав }
+  /api/claims/{id}/reject:
+    post:
+      parameters:
+        - { name: id, in: path, required: true, schema: { type: integer, example: 1 } }
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema: { $ref: '#/components/schemas/Decision' }
+            example: { comment: Не совпадают приметы }
+      responses:
+        '200': { description: Отклонено (только ответственный) }
+        '403': { description: Нет прав }
+components:
+  schemas:
+    Login:
+      type: object
+      properties: { login: { type: string }, password: { type: string } }
+    NewItem:
+      type: object
+      properties:
+        category: { type: string }
+        foundPlace: { type: string }
+        foundOn: { type: string, format: date }
+        publicDescription: { type: string }
+        hiddenDetails: { type: string }
+    NewClaim:
+      type: object
+      properties: { itemId: { type: integer }, description: { type: string }, contact: { type: string } }
+    Decision:
+      type: object
+      properties: { comment: { type: string } }

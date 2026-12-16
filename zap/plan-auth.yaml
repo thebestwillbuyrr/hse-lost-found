@@ -1,0 +1,37 @@
+# Проход от имени обычного пользователя user1 (токен в ZAP_AUTH_HEADER_VALUE, см. compose.yaml).
+# Контрольные запросы проверяют, что вход реально сработал и права ограничены.
+env:
+  contexts:
+    - name: stand
+      urls:
+        - http://app:8080
+      includePaths:
+        - 'http://app:8080/(health|api/.*)'
+  parameters:
+    failOnError: true
+    failOnWarning: false
+    progressToStdout: true
+    maxDuration: 120
+jobs:
+  - type: openapi
+    parameters:
+      apiFile: /zap/wrk/openapi.yaml
+      targetUrl: http://app:8080
+      context: stand
+  - type: requestor
+    requests:
+      - { name: items-allowed, url: 'http://app:8080/api/items', method: GET, responseCode: 200 }
+      - { name: own-claim, url: 'http://app:8080/api/claims/1', method: GET, responseCode: 200 }
+      - { name: register-item-forbidden, url: 'http://app:8080/api/items', method: POST, data: '{"category":"x","foundPlace":"x","foundOn":"2026-12-01","publicDescription":"x","hiddenDetails":"x"}', responseCode: 403 }
+      - { name: approve-forbidden, url: 'http://app:8080/api/claims/1/approve', method: POST, responseCode: 403 }
+      - { name: item-claims-forbidden, url: 'http://app:8080/api/items/1/claims', method: GET, responseCode: 403 }
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 2
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /zap/wrk/reports
+      reportFile: auth.json
+      reportTitle: lost-found authenticated DAST (user1)
+      displayReport: false

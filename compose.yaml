@@ -1,0 +1,60 @@
+# Локальный стенд. Приложение доступно только с этого компьютера: 127.0.0.1:18080.
+# ZAP запускается только с профилем scan и находится в отдельной внутренней сети
+# без выхода наружу: он видит только приложение (http://app:8080).
+services:
+  app:
+    build:
+      context: .
+      args:
+        BUILD_REVISION: ${BUILD_REVISION:-unrecorded}
+    image: lost-found:local
+    environment:
+      # Демо-пароль вымышленный и нужен только стенду (см. Seed.cs).
+      DemoSeed__Password: demo-only-not-secret
+    ports:
+      - "127.0.0.1:${STAND_PORT:-18080}:8080"
+    networks:
+      - public_stand
+      - scan_only
+    healthcheck:
+      test: ["CMD", "dotnet", "LostFound.Api.dll", "--healthcheck"]
+      interval: 5s
+      timeout: 4s
+      start_period: 5s
+      retries: 12
+
+  zap-anon:
+    image: ${ZAP_IMAGE:-zaproxy/zap-stable}
+    profiles: [scan]
+    depends_on:
+      app:
+        condition: service_healthy
+    volumes:
+      - ./zap:/zap/wrk:rw
+    working_dir: /zap/wrk
+    command: ["zap.sh", "-cmd", "-autorun", "/zap/wrk/plan-anon.yaml"]
+    networks:
+      - scan_only
+
+  zap-auth:
+    image: ${ZAP_IMAGE:-zaproxy/zap-stable}
+    profiles: [scan]
+    depends_on:
+      app:
+        condition: service_healthy
+    environment:
+      # Токен пользователя user1 передаётся снаружи при запуске (см. dast.yml).
+      ZAP_AUTH_HEADER: Authorization
+      ZAP_AUTH_HEADER_VALUE: "Bearer ${ZAP_TOKEN:-missing}"
+      ZAP_AUTH_HEADER_SITE: "app"
+    volumes:
+      - ./zap:/zap/wrk:rw
+    working_dir: /zap/wrk
+    command: ["zap.sh", "-cmd", "-autorun", "/zap/wrk/plan-auth.yaml"]
+    networks:
+      - scan_only
+
+networks:
+  public_stand: {}
+  scan_only:
+    internal: true

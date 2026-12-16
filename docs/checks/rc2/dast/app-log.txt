@@ -1,0 +1,32 @@
+app-1  | warn: LostFound.Api[0]
+app-1  |       Включены демонстрационные учётные записи и данные
+app-1  | warn: Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository[60]
+app-1  |       Storing keys in a directory '/home/app/.aspnet/DataProtection-Keys' that may not be persisted outside of the container. Protected data will be unavailable when container is destroyed. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+app-1  | warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+app-1  |       No XML encryptor configured. Key {f776797c-a804-4c1c-9637-c75f12e53508} may be persisted to storage in unencrypted form.
+app-1  | info: Microsoft.Hosting.Lifetime[14]
+app-1  |       Now listening on: http://[::]:8080
+app-1  | info: Microsoft.Hosting.Lifetime[0]
+app-1  |       Application started. Press Ctrl+C to shut down.
+app-1  | info: Microsoft.Hosting.Lifetime[0]
+app-1  |       Hosting environment: Production
+app-1  | info: Microsoft.Hosting.Lifetime[0]
+app-1  |       Content root path: /app
+app-1  | warn: LostFound.Api.Tokens[0]
+app-1  |       Jwt:Key не задан, используется случайный ключ до перезапуска
+app-1  | info: Microsoft.Hosting.Lifetime[0]
+app-1  |       Application is shutting down...
+app-1  | warn: LostFound.Api[0]
+app-1  |       Включены демонстрационные учётные записи и данные
+app-1  | warn: Microsoft.AspNetCore.DataProtection.Repositories.FileSystemXmlRepository[60]
+app-1  |       Storing keys in a directory '/home/app/.aspnet/DataProtection-Keys' that may not be persisted outside of the container. Protected data will be unavailable when container is destroyed. For more information go to https://aka.ms/aspnet/dataprotectionwarning
+app-1  | info: Microsoft.Hosting.Lifetime[14]
+app-1  |       Now listening on: http://[::]:8080
+app-1  | info: Microsoft.Hosting.Lifetime[0]
+app-1  |       Application started. Press Ctrl+C to shut down.
+app-1  | info: Microsoft.Hosting.Lifetime[0]
+app-1  |       Hosting environment: Production
+app-1  | info: Microsoft.Hosting.Lifetime[0]
+app-1  |       Content root path: /app
+app-1  | warn: LostFound.Api.Tokens[0]
+app-1  |       Jwt:Key не задан, используется случайный ключ до перезапуска

@@ -1,0 +1,34 @@
+@baseUrl = http://127.0.0.1:18080
+
+### 0. Стенд работает: 200
+GET {{baseUrl}}/health
+
+### 1. Вход. Пользователи: user1, user2 (пользователи), staff1 (сотрудник), resp1 (ответственный).
+# Скопируйте accessToken из ответа в @token ниже.
+POST {{baseUrl}}/api/auth/login
+Content-Type: application/json
+
+{"login":"user1","password":"demo-only-not-secret"}
+
+###
+@token = вставьте_токен
+
+### 2. Каталог: у пользователя без примет (hiddenDetails)
+GET {{baseUrl}}/api/items
+Authorization: Bearer {{token}}
+
+### 3. У владельца user1 ожидается 200. Для проверки чужой заявки войдите как user2
+# и подставьте его токен: тот же запрос вернёт 404.
+GET {{baseUrl}}/api/claims/1
+Authorization: Bearer {{token}}
+
+### 4. Заявка на вещь. Поле owner в теле игнорируется.
+POST {{baseUrl}}/api/claims
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{"itemId":3,"owner":"someone-else","description":"Мой зонт, зелёный","contact":"me@example.org"}
+
+### 5. Выдача: 403 для всех, кроме resp1
+POST {{baseUrl}}/api/claims/1/approve
+Authorization: Bearer {{token}}

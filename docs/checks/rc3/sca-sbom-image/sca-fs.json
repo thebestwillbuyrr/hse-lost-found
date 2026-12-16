@@ -1,0 +1,10 @@
+{
+  "SchemaVersion": 2,
+  "Trivy": {
+    "Version": "0.76.2"
+  },
+  "ReportID": "01a27ef9-41cf-7cd6-8c3a-95a272d75b7b",
+  "CreatedAt": "2026-12-16T13:09:54.255842362Z",
+  "ArtifactName": "src/LostFound.Api",
+  "ArtifactType": "filesystem"
+}

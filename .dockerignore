@@ -1,0 +1,17 @@
+.git
+.github
+.vscode
+**/bin
+**/obj
+TestResults
+Evidence
+Publish
+.env
+.env.*
+*.user
+.vs
+.idea
+evidence/
+.trivy-cache/
+zap/reports/
+docs/checks/

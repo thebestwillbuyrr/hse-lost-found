@@ -1,0 +1,28 @@
+name: DAST
+
+# Запуск вручную: Actions → DAST → Run workflow.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  zap:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build candidate
+        run: docker build --build-arg BUILD_REVISION="$GITHUB_SHA" -t lost-found:local .
+      - name: Passive DAST on the candidate image
+        env:
+          BUILD_REVISION: ${{ github.sha }}
+        run: bash scripts/check-dast.sh
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: dast-${{ github.sha }}-${{ github.run_attempt }}
+          path: evidence/dast/

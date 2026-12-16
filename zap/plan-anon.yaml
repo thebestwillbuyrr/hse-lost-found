@@ -1,0 +1,35 @@
+# Проход без входа: всё, кроме /health и входа, должно отвечать 401.
+env:
+  contexts:
+    - name: stand
+      urls:
+        - http://app:8080
+      includePaths:
+        - 'http://app:8080/(health|api/.*)'
+  parameters:
+    failOnError: true
+    failOnWarning: false
+    progressToStdout: true
+    maxDuration: 120
+jobs:
+  - type: openapi
+    parameters:
+      apiFile: /zap/wrk/openapi.yaml
+      targetUrl: http://app:8080
+      context: stand
+  - type: requestor
+    requests:
+      - { name: health, url: 'http://app:8080/health', method: GET, responseCode: 200 }
+      - { name: items-denied, url: 'http://app:8080/api/items', method: GET, responseCode: 401 }
+      - { name: item-denied, url: 'http://app:8080/api/items/1', method: GET, responseCode: 401 }
+      - { name: claim-denied, url: 'http://app:8080/api/claims/1', method: GET, responseCode: 401 }
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 2
+  - type: report
+    parameters:
+      template: traditional-json
+      reportDir: /zap/wrk/reports
+      reportFile: anon.json
+      reportTitle: lost-found anonymous DAST
+      displayReport: false

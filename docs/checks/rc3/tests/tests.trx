@@ -1,0 +1,632 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="fec3e71c-55f3-4e4b-b885-5275cffd640a" name="@runnervmdxvd2 2026-12-16 13:08:41" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-16T13:08:41.6623535+00:00" queuing="2026-12-16T13:08:41.6623536+00:00" start="2026-12-16T13:08:37.8329791+00:00" finish="2026-12-16T13:08:53.0851333+00:00" />
+  <TestSettings name="default" id="2d4d0b2e-3fa0-4a46-bb54-d5d13de5a919">
+    <Deployment runDeploymentRoot="_runnervmdxvd2_2026-12-16_13_08_41" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="e2475047-d7e8-4f6a-a021-265c3f5270bd" testId="535d8e64-8141-281d-a5f9-d2261db96e7d" testName="LostFound.Tests.SmokeTests.Sixth_Login_In_One_Window_Is_Limited" computerName="runnervmdxvd2" duration="00:00:01.0038088" startTime="2026-12-16T13:08:47.5906369+00:00" endTime="2026-12-16T13:08:47.5906370+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e2475047-d7e8-4f6a-a021-265c3f5270bd" />
+    <UnitTestResult executionId="e3a81f59-40a1-478d-8090-699c5b1a0416" testId="594501b8-1034-af0a-e504-c4ff1303a62e" testName="LostFound.Tests.SmokeTests.Wrong_Login_Or_Password_Returns_Same_401(login: &quot;nobody&quot;, password: &quot;demo-only-not-secret&quot;)" computerName="runnervmdxvd2" duration="00:00:00.7682481" startTime="2026-12-16T13:08:45.3687023+00:00" endTime="2026-12-16T13:08:45.3687025+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e3a81f59-40a1-478d-8090-699c5b1a0416" />
+    <UnitTestResult executionId="24700a0e-1cab-46f3-9dc8-e5c738a9f497" testId="133705ce-d7c4-041f-e013-612f9ad0d06d" testName="LostFound.Tests.ItemVisibilityTests.Staff_And_Responsible_See_Hidden_Details(login: &quot;staff1&quot;)" computerName="runnervmdxvd2" duration="00:00:00.6809049" startTime="2026-12-16T13:08:48.2360462+00:00" endTime="2026-12-16T13:08:48.2360463+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="24700a0e-1cab-46f3-9dc8-e5c738a9f497" />
+    <UnitTestResult executionId="d2b22fc0-5c34-44a4-b3ab-b65112ad275a" testId="40036e4b-d3b8-cf27-06d3-d19756893973" testName="LostFound.Tests.ItemVisibilityTests.Only_Staff_Can_Register_Item(login: &quot;user1&quot;)" computerName="runnervmdxvd2" duration="00:00:00.7918698" startTime="2026-12-16T13:08:51.2206673+00:00" endTime="2026-12-16T13:08:51.2206674+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d2b22fc0-5c34-44a4-b3ab-b65112ad275a" />
+    <UnitTestResult executionId="7d311e58-8366-47d3-a064-e25cc65d06ab" testId="dfd3e38d-e3b7-009f-be0c-92d6b7862a40" testName="LostFound.Tests.IssueRulesTests.Issued_Item_Disappears_From_User_Catalog" computerName="runnervmdxvd2" duration="00:00:01.0591656" startTime="2026-12-16T13:08:43.9760757+00:00" endTime="2026-12-16T13:08:43.9760757+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7d311e58-8366-47d3-a064-e25cc65d06ab" />
+    <UnitTestResult executionId="253c92d8-e42c-40b8-9128-4e5536010e06" testId="7daabed8-f190-db26-5841-a8d07c061690" testName="LostFound.Tests.PasswordTests.Unknown_Login_And_Wrong_Password_Each_Verify_One_Hash" computerName="runnervmdxvd2" duration="00:00:00.4069879" startTime="2026-12-16T13:08:47.5544901+00:00" endTime="2026-12-16T13:08:47.5544902+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="253c92d8-e42c-40b8-9128-4e5536010e06" />
+    <UnitTestResult executionId="70b14669-2871-44b8-8779-0b92c8ec14f8" testId="ee00fb88-361d-b749-82a4-6f2e10c188ff" testName="LostFound.Tests.SmokeTests.Forged_Token_Returns_401" computerName="runnervmdxvd2" duration="00:00:01.2286974" startTime="2026-12-16T13:08:41.7635366+00:00" endTime="2026-12-16T13:08:41.7635368+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="70b14669-2871-44b8-8779-0b92c8ec14f8" />
+    <UnitTestResult executionId="07c764cf-009b-4b0a-9564-c44e63e410bf" testId="b012183f-ce39-2929-9586-723501774898" testName="LostFound.Tests.ItemVisibilityTests.Staff_Registers_Item_And_User_Sees_It_Without_Details" computerName="runnervmdxvd2" duration="00:00:00.7301896" startTime="2026-12-16T13:08:49.5977509+00:00" endTime="2026-12-16T13:08:49.5977509+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="07c764cf-009b-4b0a-9564-c44e63e410bf" />
+    <UnitTestResult executionId="33d81350-424d-4a2a-9040-5eb4edeeb3b4" testId="01dc46d4-015c-d578-f6e9-c31c7811ddaf" testName="LostFound.Tests.IssueRulesTests.Responsible_Approves_And_Issue_Is_Recorded" computerName="runnervmdxvd2" duration="00:00:00.6456761" startTime="2026-12-16T13:08:46.3172496+00:00" endTime="2026-12-16T13:08:46.3172497+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="33d81350-424d-4a2a-9040-5eb4edeeb3b4" />
+    <UnitTestResult executionId="28542be7-3f5e-46e2-857a-040fb0eb0921" testId="d8d88981-c3a8-e437-e4b8-e7b2d7e47f77" testName="LostFound.Tests.SmokeTests.Api_Without_Token_Returns_401(url: &quot;/api/items&quot;)" computerName="runnervmdxvd2" duration="00:00:01.1262146" startTime="2026-12-16T13:08:42.8897954+00:00" endTime="2026-12-16T13:08:42.8897955+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="28542be7-3f5e-46e2-857a-040fb0eb0921" />
+    <UnitTestResult executionId="6e7b66f8-cb5b-4ade-b59d-eff13c8acc84" testId="b9e414e8-c9d5-3c7a-cc72-a286092a7b38" testName="LostFound.Tests.IssueRulesTests.Two_Approvals_Have_One_Winner" computerName="runnervmdxvd2" duration="00:00:01.1188455" startTime="2026-12-16T13:08:42.9158289+00:00" endTime="2026-12-16T13:08:42.9158290+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6e7b66f8-cb5b-4ade-b59d-eff13c8acc84" />
+    <UnitTestResult executionId="1be531d4-19af-4252-bda6-e5895fb590a3" testId="fa120e9d-d1b0-5ce1-4135-6ca33a969c92" testName="LostFound.Tests.ClaimAccessTests.Owner_From_Body_Is_Ignored" computerName="runnervmdxvd2" duration="00:00:00.4260172" startTime="2026-12-16T13:08:53.0307058+00:00" endTime="2026-12-16T13:08:53.0307058+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1be531d4-19af-4252-bda6-e5895fb590a3" />
+    <UnitTestResult executionId="9582fbb8-e3e9-493a-92fd-4a90e4a5b6b1" testId="597b952d-0376-dfb4-bc30-54e44e88d421" testName="LostFound.Tests.IssueRulesTests.Concurrent_Claims_Create_One_Pending_Claim" computerName="runnervmdxvd2" duration="00:00:01.6836331" startTime="2026-12-16T13:08:40.5396004+00:00" endTime="2026-12-16T13:08:40.5396005+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9582fbb8-e3e9-493a-92fd-4a90e4a5b6b1" />
+    <UnitTestResult executionId="fe636290-a0fa-40c3-a02b-e36b58f63074" testId="0403bdda-bb50-d138-0714-d8efbbc9607e" testName="LostFound.Tests.IssueRulesTests.Cannot_Claim_Already_Issued_Item" computerName="runnervmdxvd2" duration="00:00:00.8222153" startTime="2026-12-16T13:08:47.1414911+00:00" endTime="2026-12-16T13:08:47.1414912+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fe636290-a0fa-40c3-a02b-e36b58f63074" />
+    <UnitTestResult executionId="35625b5e-fd57-4f7b-8342-6d0f0334eddc" testId="9d90f29b-6618-9bc6-76b4-eea202619ecd" testName="LostFound.Tests.IssueRulesTests.Not_Responsible_Cannot_Approve(login: &quot;staff1&quot;)" computerName="runnervmdxvd2" duration="00:00:00.8813639" startTime="2026-12-16T13:08:44.8576075+00:00" endTime="2026-12-16T13:08:44.8576076+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="35625b5e-fd57-4f7b-8342-6d0f0334eddc" />
+    <UnitTestResult executionId="2633f2ab-9738-45bf-93ef-43b30830d223" testId="d5bc108b-ac43-f1a1-198d-bb568d815ecd" testName="LostFound.Tests.SmokeTests.Api_Without_Token_Returns_401(url: &quot;/api/items/1&quot;)" computerName="runnervmdxvd2" duration="00:00:00.6497176" startTime="2026-12-16T13:08:43.5420699+00:00" endTime="2026-12-16T13:08:43.5420700+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2633f2ab-9738-45bf-93ef-43b30830d223" />
+    <UnitTestResult executionId="664b9685-58e5-4bfb-bb74-97d1ea3b1ad7" testId="6f04b06d-280a-e9ce-0170-622a5e7ce853" testName="LostFound.Tests.IssueRulesTests.Item_Is_Issued_Only_Once" computerName="runnervmdxvd2" duration="00:00:01.2575860" startTime="2026-12-16T13:08:41.7940787+00:00" endTime="2026-12-16T13:08:41.7940788+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="664b9685-58e5-4bfb-bb74-97d1ea3b1ad7" />
+    <UnitTestResult executionId="9e8bb348-c3b1-4f85-affe-92d2d3636c5a" testId="df52771d-8197-d533-7c79-1dbbcba14bac" testName="LostFound.Tests.ItemVisibilityTests.Only_Staff_Can_Register_Item(login: &quot;resp1&quot;)" computerName="runnervmdxvd2" duration="00:00:00.8269620" startTime="2026-12-16T13:08:50.4279518+00:00" endTime="2026-12-16T13:08:50.4279519+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9e8bb348-c3b1-4f85-affe-92d2d3636c5a" />
+    <UnitTestResult executionId="a4a18f02-49d5-47d7-9d79-92c8977e8346" testId="d7329df7-3489-6dc1-2d8f-6c3239011fff" testName="LostFound.Tests.ClaimAccessTests.Owner_Reads_Own_Claim" computerName="runnervmdxvd2" duration="00:00:00.6042800" startTime="2026-12-16T13:08:52.6045002+00:00" endTime="2026-12-16T13:08:52.6045007+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a4a18f02-49d5-47d7-9d79-92c8977e8346" />
+    <UnitTestResult executionId="4f8efb2b-aca7-4490-a129-87866cc74709" testId="4c42a71b-025a-4e42-78c2-cfcb39cbf59b" testName="LostFound.Tests.ClaimAccessTests.Responsible_Reads_Any_Claim" computerName="runnervmdxvd2" duration="00:00:00.6841768" startTime="2026-12-16T13:08:49.7517553+00:00" endTime="2026-12-16T13:08:49.7517555+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4f8efb2b-aca7-4490-a129-87866cc74709" />
+    <UnitTestResult executionId="9ebd811b-a14b-45c1-8f27-65aada47a3a7" testId="0a3925ab-8f51-20c5-ea02-6459bd658072" testName="LostFound.Tests.ItemVisibilityTests.User_Gets_Item_Without_Hidden_Details" computerName="runnervmdxvd2" duration="00:00:00.8470464" startTime="2026-12-16T13:08:52.7223878+00:00" endTime="2026-12-16T13:08:52.7223878+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9ebd811b-a14b-45c1-8f27-65aada47a3a7" />
+    <UnitTestResult executionId="9c7045d0-f13e-4959-9abc-dfec2c480d80" testId="19c3cab0-337e-48b2-212d-7c16a8d5cf84" testName="LostFound.Tests.ClaimAccessTests.My_Claims_Contain_Only_Own" computerName="runnervmdxvd2" duration="00:00:00.7420128" startTime="2026-12-16T13:08:51.1995294+00:00" endTime="2026-12-16T13:08:51.1995294+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9c7045d0-f13e-4959-9abc-dfec2c480d80" />
+    <UnitTestResult executionId="60d1f888-baa8-4f6d-bb35-933c44a9dd30" testId="072c5def-d49f-1afc-8162-067bbacd6a81" testName="LostFound.Tests.ClaimAccessTests.Foreign_And_Missing_Claim_Look_The_Same" computerName="runnervmdxvd2" duration="00:00:00.7977438" startTime="2026-12-16T13:08:51.9990933+00:00" endTime="2026-12-16T13:08:51.9990934+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="60d1f888-baa8-4f6d-bb35-933c44a9dd30" />
+    <UnitTestResult executionId="8dd9e235-477e-4fe4-917a-9f6eb7044476" testId="76a2c17f-42f7-115d-f28f-077cfbe777d6" testName="LostFound.Tests.SmokeTests.Api_Without_Token_Returns_401(url: &quot;/api/claims/1&quot;)" computerName="runnervmdxvd2" duration="00:00:00.5262232" startTime="2026-12-16T13:08:44.0687236+00:00" endTime="2026-12-16T13:08:44.0687237+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8dd9e235-477e-4fe4-917a-9f6eb7044476" />
+    <UnitTestResult executionId="1b28c7ee-600b-44e5-8f6b-e77bfc6f5891" testId="26c86c9f-0d97-dc62-1868-cd7bfe54ea15" testName="LostFound.Tests.SmokeTests.Wrong_Login_Or_Password_Returns_Same_401(login: &quot;user1&quot;, password: &quot;wrong-password&quot;)" computerName="runnervmdxvd2" duration="00:00:00.6435012" startTime="2026-12-16T13:08:46.0140960+00:00" endTime="2026-12-16T13:08:46.0140962+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1b28c7ee-600b-44e5-8f6b-e77bfc6f5891" />
+    <UnitTestResult executionId="1dbcbc40-f397-4ec6-a2b5-4b8a1fa4cd96" testId="343c761c-0505-b45b-836c-cc16e20ad54f" testName="LostFound.Tests.SmokeTests.Health_Is_Available_Without_Login" computerName="runnervmdxvd2" duration="00:00:00.5729511" startTime="2026-12-16T13:08:46.5863185+00:00" endTime="2026-12-16T13:08:46.5863187+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1dbcbc40-f397-4ec6-a2b5-4b8a1fa4cd96" />
+    <UnitTestResult executionId="20d7019f-1b61-4e72-82ad-a145315185f6" testId="a60fcd68-23f7-d6c0-1553-72185f0cba4a" testName="LostFound.Tests.ItemVisibilityTests.Staff_And_Responsible_See_Hidden_Details(login: &quot;resp1&quot;)" computerName="runnervmdxvd2" duration="00:00:00.6295503" startTime="2026-12-16T13:08:48.8675100+00:00" endTime="2026-12-16T13:08:48.8675101+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="20d7019f-1b61-4e72-82ad-a145315185f6" />
+    <UnitTestResult executionId="bd0ebc03-288f-4f7c-97e9-070afc1e860e" testId="80c9ae2e-0641-e96a-adce-80be87de19c9" testName="LostFound.Tests.SmokeTests.Correct_Login_Gives_Working_Token" computerName="runnervmdxvd2" duration="00:00:00.7992483" startTime="2026-12-16T13:08:48.3905309+00:00" endTime="2026-12-16T13:08:48.3905311+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bd0ebc03-288f-4f7c-97e9-070afc1e860e" />
+    <UnitTestResult executionId="5f57d025-29e7-45cd-b7a5-2c2099706d56" testId="466fea2d-6df3-53e5-3083-d6a79ace135f" testName="LostFound.Tests.SmokeTests.Public_And_Private_Responses_Set_Security_Headers" computerName="runnervmdxvd2" duration="00:00:01.6666852" startTime="2026-12-16T13:08:40.5287307+00:00" endTime="2026-12-16T13:08:40.5287901+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5f57d025-29e7-45cd-b7a5-2c2099706d56" />
+    <UnitTestResult executionId="5c772d4d-5cd7-41cd-8def-2e77aad6fc34" testId="5d997611-6798-377d-c66c-006f02df4f63" testName="LostFound.Tests.SmokeTests.Api_Without_Token_Returns_401(url: &quot;/api/claims/my&quot;)" computerName="runnervmdxvd2" duration="00:00:00.5300772" startTime="2026-12-16T13:08:44.6000226+00:00" endTime="2026-12-16T13:08:44.6000228+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5c772d4d-5cd7-41cd-8def-2e77aad6fc34" />
+    <UnitTestResult executionId="9a5b48b0-bfb1-4326-a7b1-9ddf0db605be" testId="cb736809-c2e0-fd25-6b71-7b3f8f9df374" testName="LostFound.Tests.ClaimAccessTests.Other_User_Gets_404_For_Someone_Elses_Claim" computerName="runnervmdxvd2" duration="00:00:00.6728568" startTime="2026-12-16T13:08:49.0662690+00:00" endTime="2026-12-16T13:08:49.0662690+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9a5b48b0-bfb1-4326-a7b1-9ddf0db605be" />
+    <UnitTestResult executionId="37c735db-55ca-4a81-87ee-afcab4c6b19f" testId="740ea5ca-ed5d-33d9-2736-ff1346640fbb" testName="LostFound.Tests.ItemVisibilityTests.User_Catalog_Has_No_Hidden_Details" computerName="runnervmdxvd2" duration="00:00:00.6538501" startTime="2026-12-16T13:08:51.8751251+00:00" endTime="2026-12-16T13:08:51.8751253+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="37c735db-55ca-4a81-87ee-afcab4c6b19f" />
+    <UnitTestResult executionId="360bfb56-a59e-4c75-9688-81875701a4c1" testId="ceab2f9c-2abc-9b2d-4e51-111784ca685d" testName="LostFound.Tests.ClaimAccessTests.Only_Responsible_Sees_All_Claims_For_Item" computerName="runnervmdxvd2" duration="00:00:00.7048695" startTime="2026-12-16T13:08:50.4577183+00:00" endTime="2026-12-16T13:08:50.4577184+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="360bfb56-a59e-4c75-9688-81875701a4c1" />
+    <UnitTestResult executionId="324069d6-4290-4cee-812f-be0104489cfd" testId="3405b23c-183a-48a3-a83e-cda6fb2fa84d" testName="LostFound.Tests.IssueRulesTests.Not_Responsible_Cannot_Approve(login: &quot;user1&quot;)" computerName="runnervmdxvd2" duration="00:00:00.8112534" startTime="2026-12-16T13:08:45.6710802+00:00" endTime="2026-12-16T13:08:45.6710803+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="324069d6-4290-4cee-812f-be0104489cfd" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="LostFound.Tests.SmokeTests.Api_Without_Token_Returns_401(url: &quot;/api/claims/1&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="76a2c17f-42f7-115d-f28f-077cfbe777d6">
+      <Execution id="8dd9e235-477e-4fe4-917a-9f6eb7044476" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.SmokeTests" name="Api_Without_Token_Returns_401" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.SmokeTests.Api_Without_Token_Returns_401(url: &quot;/api/items/1&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="d5bc108b-ac43-f1a1-198d-bb568d815ecd">
+      <Execution id="2633f2ab-9738-45bf-93ef-43b30830d223" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.SmokeTests" name="Api_Without_Token_Returns_401" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.SmokeTests.Sixth_Login_In_One_Window_Is_Limited" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="535d8e64-8141-281d-a5f9-d2261db96e7d">
+      <Execution id="e2475047-d7e8-4f6a-a021-265c3f5270bd" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.SmokeTests" name="Sixth_Login_In_One_Window_Is_Limited" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ItemVisibilityTests.Only_Staff_Can_Register_Item(login: &quot;resp1&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="df52771d-8197-d533-7c79-1dbbcba14bac">
+      <Execution id="9e8bb348-c3b1-4f85-affe-92d2d3636c5a" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ItemVisibilityTests" name="Only_Staff_Can_Register_Item" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ClaimAccessTests.Foreign_And_Missing_Claim_Look_The_Same" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="072c5def-d49f-1afc-8162-067bbacd6a81">
+      <Execution id="60d1f888-baa8-4f6d-bb35-933c44a9dd30" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ClaimAccessTests" name="Foreign_And_Missing_Claim_Look_The_Same" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.IssueRulesTests.Not_Responsible_Cannot_Approve(login: &quot;staff1&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="9d90f29b-6618-9bc6-76b4-eea202619ecd">
+      <Execution id="35625b5e-fd57-4f7b-8342-6d0f0334eddc" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.IssueRulesTests" name="Not_Responsible_Cannot_Approve" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ClaimAccessTests.Only_Responsible_Sees_All_Claims_For_Item" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="ceab2f9c-2abc-9b2d-4e51-111784ca685d">
+      <Execution id="360bfb56-a59e-4c75-9688-81875701a4c1" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ClaimAccessTests" name="Only_Responsible_Sees_All_Claims_For_Item" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ClaimAccessTests.My_Claims_Contain_Only_Own" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="19c3cab0-337e-48b2-212d-7c16a8d5cf84">
+      <Execution id="9c7045d0-f13e-4959-9abc-dfec2c480d80" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ClaimAccessTests" name="My_Claims_Contain_Only_Own" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.SmokeTests.Correct_Login_Gives_Working_Token" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="80c9ae2e-0641-e96a-adce-80be87de19c9">
+      <Execution id="bd0ebc03-288f-4f7c-97e9-070afc1e860e" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.SmokeTests" name="Correct_Login_Gives_Working_Token" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ClaimAccessTests.Responsible_Reads_Any_Claim" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="4c42a71b-025a-4e42-78c2-cfcb39cbf59b">
+      <Execution id="4f8efb2b-aca7-4490-a129-87866cc74709" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ClaimAccessTests" name="Responsible_Reads_Any_Claim" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ItemVisibilityTests.User_Gets_Item_Without_Hidden_Details" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="0a3925ab-8f51-20c5-ea02-6459bd658072">
+      <Execution id="9ebd811b-a14b-45c1-8f27-65aada47a3a7" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ItemVisibilityTests" name="User_Gets_Item_Without_Hidden_Details" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ItemVisibilityTests.User_Catalog_Has_No_Hidden_Details" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="740ea5ca-ed5d-33d9-2736-ff1346640fbb">
+      <Execution id="37c735db-55ca-4a81-87ee-afcab4c6b19f" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ItemVisibilityTests" name="User_Catalog_Has_No_Hidden_Details" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.SmokeTests.Public_And_Private_Responses_Set_Security_Headers" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="466fea2d-6df3-53e5-3083-d6a79ace135f">
+      <Execution id="5f57d025-29e7-45cd-b7a5-2c2099706d56" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.SmokeTests" name="Public_And_Private_Responses_Set_Security_Headers" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ItemVisibilityTests.Only_Staff_Can_Register_Item(login: &quot;user1&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="40036e4b-d3b8-cf27-06d3-d19756893973">
+      <Execution id="d2b22fc0-5c34-44a4-b3ab-b65112ad275a" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ItemVisibilityTests" name="Only_Staff_Can_Register_Item" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ClaimAccessTests.Owner_From_Body_Is_Ignored" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="fa120e9d-d1b0-5ce1-4135-6ca33a969c92">
+      <Execution id="1be531d4-19af-4252-bda6-e5895fb590a3" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ClaimAccessTests" name="Owner_From_Body_Is_Ignored" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ItemVisibilityTests.Staff_Registers_Item_And_User_Sees_It_Without_Details" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="b012183f-ce39-2929-9586-723501774898">
+      <Execution id="07c764cf-009b-4b0a-9564-c44e63e410bf" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ItemVisibilityTests" name="Staff_Registers_Item_And_User_Sees_It_Without_Details" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.IssueRulesTests.Issued_Item_Disappears_From_User_Catalog" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="dfd3e38d-e3b7-009f-be0c-92d6b7862a40">
+      <Execution id="7d311e58-8366-47d3-a064-e25cc65d06ab" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.IssueRulesTests" name="Issued_Item_Disappears_From_User_Catalog" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.SmokeTests.Wrong_Login_Or_Password_Returns_Same_401(login: &quot;user1&quot;, password: &quot;wrong-password&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="26c86c9f-0d97-dc62-1868-cd7bfe54ea15">
+      <Execution id="1b28c7ee-600b-44e5-8f6b-e77bfc6f5891" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.SmokeTests" name="Wrong_Login_Or_Password_Returns_Same_401" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.IssueRulesTests.Two_Approvals_Have_One_Winner" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="b9e414e8-c9d5-3c7a-cc72-a286092a7b38">
+      <Execution id="6e7b66f8-cb5b-4ade-b59d-eff13c8acc84" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.IssueRulesTests" name="Two_Approvals_Have_One_Winner" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.PasswordTests.Unknown_Login_And_Wrong_Password_Each_Verify_One_Hash" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="7daabed8-f190-db26-5841-a8d07c061690">
+      <Execution id="253c92d8-e42c-40b8-9128-4e5536010e06" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.PasswordTests" name="Unknown_Login_And_Wrong_Password_Each_Verify_One_Hash" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.SmokeTests.Api_Without_Token_Returns_401(url: &quot;/api/items&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="d8d88981-c3a8-e437-e4b8-e7b2d7e47f77">
+      <Execution id="28542be7-3f5e-46e2-857a-040fb0eb0921" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.SmokeTests" name="Api_Without_Token_Returns_401" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ItemVisibilityTests.Staff_And_Responsible_See_Hidden_Details(login: &quot;resp1&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="a60fcd68-23f7-d6c0-1553-72185f0cba4a">
+      <Execution id="20d7019f-1b61-4e72-82ad-a145315185f6" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ItemVisibilityTests" name="Staff_And_Responsible_See_Hidden_Details" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.SmokeTests.Wrong_Login_Or_Password_Returns_Same_401(login: &quot;nobody&quot;, password: &quot;demo-only-not-secret&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="594501b8-1034-af0a-e504-c4ff1303a62e">
+      <Execution id="e3a81f59-40a1-478d-8090-699c5b1a0416" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.SmokeTests" name="Wrong_Login_Or_Password_Returns_Same_401" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.IssueRulesTests.Concurrent_Claims_Create_One_Pending_Claim" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="597b952d-0376-dfb4-bc30-54e44e88d421">
+      <Execution id="9582fbb8-e3e9-493a-92fd-4a90e4a5b6b1" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.IssueRulesTests" name="Concurrent_Claims_Create_One_Pending_Claim" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.IssueRulesTests.Cannot_Claim_Already_Issued_Item" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="0403bdda-bb50-d138-0714-d8efbbc9607e">
+      <Execution id="fe636290-a0fa-40c3-a02b-e36b58f63074" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.IssueRulesTests" name="Cannot_Claim_Already_Issued_Item" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.IssueRulesTests.Not_Responsible_Cannot_Approve(login: &quot;user1&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="3405b23c-183a-48a3-a83e-cda6fb2fa84d">
+      <Execution id="324069d6-4290-4cee-812f-be0104489cfd" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.IssueRulesTests" name="Not_Responsible_Cannot_Approve" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ClaimAccessTests.Owner_Reads_Own_Claim" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="d7329df7-3489-6dc1-2d8f-6c3239011fff">
+      <Execution id="a4a18f02-49d5-47d7-9d79-92c8977e8346" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ClaimAccessTests" name="Owner_Reads_Own_Claim" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.SmokeTests.Health_Is_Available_Without_Login" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="343c761c-0505-b45b-836c-cc16e20ad54f">
+      <Execution id="1dbcbc40-f397-4ec6-a2b5-4b8a1fa4cd96" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.SmokeTests" name="Health_Is_Available_Without_Login" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.IssueRulesTests.Item_Is_Issued_Only_Once" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="6f04b06d-280a-e9ce-0170-622a5e7ce853">
+      <Execution id="664b9685-58e5-4bfb-bb74-97d1ea3b1ad7" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.IssueRulesTests" name="Item_Is_Issued_Only_Once" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.SmokeTests.Api_Without_Token_Returns_401(url: &quot;/api/claims/my&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="5d997611-6798-377d-c66c-006f02df4f63">
+      <Execution id="5c772d4d-5cd7-41cd-8def-2e77aad6fc34" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.SmokeTests" name="Api_Without_Token_Returns_401" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ClaimAccessTests.Other_User_Gets_404_For_Someone_Elses_Claim" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="cb736809-c2e0-fd25-6b71-7b3f8f9df374">
+      <Execution id="9a5b48b0-bfb1-4326-a7b1-9ddf0db605be" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ClaimAccessTests" name="Other_User_Gets_404_For_Someone_Elses_Claim" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.IssueRulesTests.Responsible_Approves_And_Issue_Is_Recorded" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="01dc46d4-015c-d578-f6e9-c31c7811ddaf">
+      <Execution id="33d81350-424d-4a2a-9040-5eb4edeeb3b4" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.IssueRulesTests" name="Responsible_Approves_And_Issue_Is_Recorded" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.ItemVisibilityTests.Staff_And_Responsible_See_Hidden_Details(login: &quot;staff1&quot;)" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="133705ce-d7c4-041f-e013-612f9ad0d06d">
+      <Execution id="24700a0e-1cab-46f3-9dc8-e5c738a9f497" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.ItemVisibilityTests" name="Staff_And_Responsible_See_Hidden_Details" />
+    </UnitTest>
+    <UnitTest name="LostFound.Tests.SmokeTests.Forged_Token_Returns_401" storage="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/lostfound.tests/bin/release/net10.0/lostfound.tests.dll" id="ee00fb88-361d-b749-82a4-6f2e10c188ff">
+      <Execution id="70b14669-2871-44b8-8779-0b92c8ec14f8" />
+      <TestMethod codeBase="/home/runner/work/lost-found-ek3/lost-found-ek3/tests/LostFound.Tests/bin/Release/net10.0/LostFound.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="LostFound.Tests.SmokeTests" name="Forged_Token_Returns_401" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="535d8e64-8141-281d-a5f9-d2261db96e7d" executionId="e2475047-d7e8-4f6a-a021-265c3f5270bd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="594501b8-1034-af0a-e504-c4ff1303a62e" executionId="e3a81f59-40a1-478d-8090-699c5b1a0416" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="133705ce-d7c4-041f-e013-612f9ad0d06d" executionId="24700a0e-1cab-46f3-9dc8-e5c738a9f497" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="40036e4b-d3b8-cf27-06d3-d19756893973" executionId="d2b22fc0-5c34-44a4-b3ab-b65112ad275a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dfd3e38d-e3b7-009f-be0c-92d6b7862a40" executionId="7d311e58-8366-47d3-a064-e25cc65d06ab" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7daabed8-f190-db26-5841-a8d07c061690" executionId="253c92d8-e42c-40b8-9128-4e5536010e06" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ee00fb88-361d-b749-82a4-6f2e10c188ff" executionId="70b14669-2871-44b8-8779-0b92c8ec14f8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b012183f-ce39-2929-9586-723501774898" executionId="07c764cf-009b-4b0a-9564-c44e63e410bf" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="01dc46d4-015c-d578-f6e9-c31c7811ddaf" executionId="33d81350-424d-4a2a-9040-5eb4edeeb3b4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d8d88981-c3a8-e437-e4b8-e7b2d7e47f77" executionId="28542be7-3f5e-46e2-857a-040fb0eb0921" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b9e414e8-c9d5-3c7a-cc72-a286092a7b38" executionId="6e7b66f8-cb5b-4ade-b59d-eff13c8acc84" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="fa120e9d-d1b0-5ce1-4135-6ca33a969c92" executionId="1be531d4-19af-4252-bda6-e5895fb590a3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="597b952d-0376-dfb4-bc30-54e44e88d421" executionId="9582fbb8-e3e9-493a-92fd-4a90e4a5b6b1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0403bdda-bb50-d138-0714-d8efbbc9607e" executionId="fe636290-a0fa-40c3-a02b-e36b58f63074" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9d90f29b-6618-9bc6-76b4-eea202619ecd" executionId="35625b5e-fd57-4f7b-8342-6d0f0334eddc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d5bc108b-ac43-f1a1-198d-bb568d815ecd" executionId="2633f2ab-9738-45bf-93ef-43b30830d223" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6f04b06d-280a-e9ce-0170-622a5e7ce853" executionId="664b9685-58e5-4bfb-bb74-97d1ea3b1ad7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="df52771d-8197-d533-7c79-1dbbcba14bac" executionId="9e8bb348-c3b1-4f85-affe-92d2d3636c5a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d7329df7-3489-6dc1-2d8f-6c3239011fff" executionId="a4a18f02-49d5-47d7-9d79-92c8977e8346" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4c42a71b-025a-4e42-78c2-cfcb39cbf59b" executionId="4f8efb2b-aca7-4490-a129-87866cc74709" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0a3925ab-8f51-20c5-ea02-6459bd658072" executionId="9ebd811b-a14b-45c1-8f27-65aada47a3a7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="19c3cab0-337e-48b2-212d-7c16a8d5cf84" executionId="9c7045d0-f13e-4959-9abc-dfec2c480d80" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="072c5def-d49f-1afc-8162-067bbacd6a81" executionId="60d1f888-baa8-4f6d-bb35-933c44a9dd30" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="76a2c17f-42f7-115d-f28f-077cfbe777d6" executionId="8dd9e235-477e-4fe4-917a-9f6eb7044476" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="26c86c9f-0d97-dc62-1868-cd7bfe54ea15" executionId="1b28c7ee-600b-44e5-8f6b-e77bfc6f5891" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="343c761c-0505-b45b-836c-cc16e20ad54f" executionId="1dbcbc40-f397-4ec6-a2b5-4b8a1fa4cd96" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a60fcd68-23f7-d6c0-1553-72185f0cba4a" executionId="20d7019f-1b61-4e72-82ad-a145315185f6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="80c9ae2e-0641-e96a-adce-80be87de19c9" executionId="bd0ebc03-288f-4f7c-97e9-070afc1e860e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="466fea2d-6df3-53e5-3083-d6a79ace135f" executionId="5f57d025-29e7-45cd-b7a5-2c2099706d56" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5d997611-6798-377d-c66c-006f02df4f63" executionId="5c772d4d-5cd7-41cd-8def-2e77aad6fc34" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cb736809-c2e0-fd25-6b71-7b3f8f9df374" executionId="9a5b48b0-bfb1-4326-a7b1-9ddf0db605be" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="740ea5ca-ed5d-33d9-2736-ff1346640fbb" executionId="37c735db-55ca-4a81-87ee-afcab4c6b19f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ceab2f9c-2abc-9b2d-4e51-111784ca685d" executionId="360bfb56-a59e-4c75-9688-81875701a4c1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3405b23c-183a-48a3-a83e-cda6fb2fa84d" executionId="324069d6-4290-4cee-812f-be0104489cfd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="34" executed="34" passed="34" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 10.0.16)
+[xUnit.net 00:00:00.11]   Discovering: LostFound.Tests
+[xUnit.net 00:00:00.18]   Discovered:  LostFound.Tests
+[xUnit.net 00:00:00.19]   Starting:    LostFound.Tests
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {f0386115-9225-4649-98f0-a48d709e9bf6} may be persisted to storage in unencrypted form.
+warn: Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[35]
+      No XML encryptor configured. Key {b4952300-09df-46c6-87dd-18097338eca2} may be persisted to storage in unencrypted form.
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+warn: LostFound.Api[0]
+      Включены демонстрационные учётные записи и данные
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: /home/runner/work/lost-found-ek3/lost-found-ek3/src/LostFound.Api
+warn: LostFound.Api.Tokens[0]
+      Jwt:Key не задан, используется случайный ключ до перезапуска
+info: Microsoft.Hosting.Lifetime[0]
+      Application is shutting down...
+[xUnit.net 00:00:14.42]   Finished:    LostFound.Tests
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

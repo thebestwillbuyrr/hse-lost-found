@@ -1,0 +1,12 @@
+GET /health  200
+POST /api/auth/login  200
+POST /api/auth/login  200
+POST /api/auth/login  200
+POST /api/items  201
+GET /api/items/4  200
+POST /api/claims  201
+POST /api/claims/2/approve  200
+GET /api/items/4  404
+GET /api/items/4  200
+POST /api/claims/2/approve  409
+Сценарий пройден. Вещь выдана user2, повторная выдача отклонена.
