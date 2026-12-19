@@ -5,7 +5,7 @@ using Xunit;
 
 namespace LostFound.Tests;
 
-// SR-05, SR-06, SR-09 / D-03. Выдать вещь может только ответственный,
+// SR-05, SR-06, SR-09 / D-03, D-04. Выдать вещь может только ответственный,
 // одна вещь выдаётся один раз, выдача записывается.
 public class IssueRulesTests : TestApi
 {
@@ -117,5 +117,35 @@ public class IssueRulesTests : TestApi
         Assert.Equal(HttpStatusCode.NotFound, (await owner.GetAsync("/api/items/1")).StatusCode);
         using var staff = await As("staff1");
         Assert.Equal(HttpStatusCode.OK, (await staff.GetAsync("/api/items/1")).StatusCode);
+    }
+
+    [Fact]
+    public async Task Claim_Racing_With_Approval_Cannot_Remain_Pending()
+    {
+        using var user = await As("user2");
+        using var responsible = await As("resp1");
+        // Seed data: claim 1 belongs to user1 and targets item 1.
+        var submit = user.PostAsJsonAsync("/api/claims",
+            new { itemId = 1, description = "Наушники", contact = "demo" });
+        var approve = responsible.PostAsync("/api/claims/1/approve", null);
+        await Task.WhenAll(submit, approve);
+        using var submitted = await submit;
+        using var approved = await approve;
+        Assert.Equal(HttpStatusCode.OK, approved.StatusCode);
+        Assert.True(submitted.StatusCode is HttpStatusCode.Created or HttpStatusCode.Conflict);
+
+        var claims = await responsible.GetFromJsonAsync<List<JsonElement>>("/api/items/1/claims");
+        var winner = Assert.Single(claims!, c => c.GetProperty("status").GetString() == "Approved");
+        Assert.Equal("user1", winner.GetProperty("owner").GetString());
+        var created = submitted.StatusCode == HttpStatusCode.Created;
+        Assert.Equal(created ? 2 : 1, claims!.Count);
+        if (created)
+        {
+            var other = Assert.Single(claims, c => c.GetProperty("owner").GetString() == "user2");
+            Assert.Equal("Rejected", other.GetProperty("status").GetString());
+        }
+        var item = await responsible.GetFromJsonAsync<JsonElement>("/api/items/1");
+        Assert.Equal("Issued", item.GetProperty("status").GetString());
+        Assert.Equal("user1", item.GetProperty("issuedTo").GetString());
     }
 }
